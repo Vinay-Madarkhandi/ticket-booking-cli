@@ -730,6 +730,6 @@ Maximum Seats per Train: 72
 
 ### ⭐ Star this repo if you find it helpful!
 
-Made with ❤️ by [Your Name]
+Made with ❤️ by Vinay
 
 </div>
